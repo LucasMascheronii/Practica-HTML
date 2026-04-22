@@ -1,0 +1,85 @@
+Lucas Mascheroni 54685 Practica 1, Entornos graficos COM 03 UTN FRRO
+1. Qué es HTML, cuando fue creado, cuáles fueron las distintas versiones y cuál es la última?
+2. ¿Cuáles son los principios básicos que el W3C recomienda seguir para la creación de documentos
+con HTML?
+3. En las Especificaciones de HTML, ¿cuándo un elemento o atributo se considera desaprobado? ¿y
+obsoleto?
+4. Qué es el DTD y cuáles son los posibles DTDs contemplados en la especificación de HTML 4.01?
+5. Qué son los metadatos y cómo se especifican en HTML?
+
+1)
+ HTML (HyperText Markup Language) es el lenguaje de marcado estándar utilizado para estructurar y presentar contenido en la web, 
+basado en etiquetas, fue creado por Tim Berners-Lee en el CERN en 1991 y a dia de hoy se sigue utilizando debido a su sencillez y facilidad para programan en el
+ ademas de sus buenos resultados, ha tenido muchas  versiones, la ultima  y  actual esHTML5,
+las demas fueron: HTML 1.0/2.0 (1991-1995): Versiones iniciales, 2.0 fue el primer estándar oficial.
+HTML 3.2 (1997): Introdujo tablas y soporte mejorado para scripts.
+HTML 4.01 (1999): Una revisión estándar muy utilizada, con separación de estilo y estructura.
+XHTML 1.0 (2000): Una versión más estricta basada en XML.
+HTML5 (2014): La versión actual y más utilizada, con etiquetas semánticas (<article>, <nav>) y video/audio nativo.
+
+2) 
+1. Separación de Estructura y Presentación
+El HTML debe utilizarse exclusivamente para definir la estructura y el significado del contenido, no su apariencia.
+HTML (Estructura): Usa elementos como <h1>, <p>, <ul>, <article>.
+CSS (Presentación): Usa hojas de estilo para colores, fuentes, tamaños y diseño (layout).
+Evitar: Etiquetas obsoletas como <font> o atributos de estilo en línea (style="...").
+2. Uso de HTML Semántico
+Se deben utilizar las etiquetas que mejor describan el significado del contenido, independientemente de su visualización.
+Encabezados: Usar <h1> a <h6> para jerarquizar la información, no para cambiar el tamaño del texto.
+Estructura semántica (HTML5): Implementar etiquetas como <header>, <nav>, <main>, <footer>, <section> y <article> para definir las secciones de la página.
+3. Accesibilidad Web (WAI - Web Accessibility Initiative)
+El contenido debe cumplir con los principios WCAG: perceptible, operable, comprensible y robusto.
+Texto alternativo (alt): Toda imagen debe incluir un atributo alt descriptivo.
+Navegación por teclado: La página debe ser funcional sin necesidad de usar el ratón.
+ARIA: Usar atributos WAI-ARIA para mejorar la accesibilidad en elementos complejos.
+4. Validación y Estándares
+El código debe cumplir con la sintaxis de HTML5 para asegurar la compatibilidad entre navegadores.
+DOCTYPE: Incluir siempre <!DOCTYPE html> al inicio del documento.
+Validación: Utilizar el Servicio de Validación del W3C para corregir errores de sintaxis.
+Codificación: Especificar <meta charset="UTF-8"> para la correcta visualización de caracteres especiales.
+5. Sintaxis Limpia y Buenas Prácticas
+Minúsculas: Escribir etiquetas y atributos siempre en minúsculas.
+Cerrar etiquetas: Asegurarse de cerrar todos los elementos (ej. <p>...</p>).
+Comillas: Envolver los valores de los atributos siempre entre comillas (ej. class="contenedor").
+6. Diseño para la Interoperabilidad y la Web Global
+Compatibilidad: El diseño debe ser responsivo y funcionar en diferentes dispositivos y navegadores.
+Internacionalización: Optar por un lenguaje claro y evitar regionalismos para garantizar la comprensión global.
+
+3) 
+1. Elemento o Atributo Desaprobado (Deprecated)  se utiliza cuando se desaconseja el uso de un elemento porque ha sido superado por nuevas tecnologías (generalmente CSS) o por elementos más funcionales.
+Significado: La especificación indica que no debe usarse en páginas nuevas, aunque los navegadores aún mantienen el soporte para asegurar la compatibilidad con sitios antiguos.
+Ejemplos: <font>, <center>, <big>, <strike> (todos reemplazados por propiedades de CSS).
+2. Elemento o Atributo Obsoleto (Obsolete)
+En HTML5, el término deprecated ha sido reemplazado oficialmente por Obsolete. Se usa para describir características que ya no forman parte de la especificación técnica.
+Significado: Se desaconseja totalmente su uso. Al no estar definidos en el estándar actual, suelen generar errores en los validadores de código.
+Soporte: Aunque algunos navegadores pueden reconocerlos por el momento, ya no existe garantía de funcionamiento en futuras versiones o nuevos motores de renderizado.
+
+4) DTD (Document Type Definition)
+Es un conjunto de reglas sintácticas que definen la estructura, los elementos y los atributos permitidos en un documento XML o SGML. En HTML 4.01, el DTD especifica qué etiquetas son legales y cómo deben anidarse para asegurar la validez del documento.
+Tipos principales de DTD en HTML 4.01
+DTD Estricto (Strict DTD): Excluye elementos y atributos de presentación (como <font>) que el W3C buscaba eliminar en favor de CSS.
+DTD Transicional (Transitional DTD): El más común en su momento. Incluye todo lo del DTD estricto, pero permite elementos de presentación antiguos para facilitar la transición hacia estándares modernos.
+DTD de Conjunto de Marcos (Frameset DTD): Diseñado específicamente para documentos que dividen la pantalla en zonas independientes. Es igual al Transicional, pero utiliza el elemento <frameset> en lugar de <body>.
+
+5) 
+Metadatos
+Los metadatos son "datos sobre los datos": información estructurada que describe el contenido, propósito y características de una página web. 
+Están diseñados para que los navegadores y motores de búsqueda entiendan el contexto del documento, por lo que no se muestran directamente al usuario.
+Uso y especificación en HTML
+Ubicación: Se definen siempre dentro del elemento <head> ... </head>.
+Estructura: Generalmente utilizan pares de atributos name (el nombre de la propiedad) y content (el valor o información).
+Ejemplos clave (Meta Tags)
+Descripción: <meta name="description" content="Resumen de la página">
+(Fundamental para el SEO y lo que aparece en los resultados de Google).
+Codificación: <meta charset="UTF-8">
+(Define el conjunto de caracteres para evitar errores con tildes y eñes).
+Viewport: <meta name="viewport" content="width=device-width, initial-scale=1.0">
+(Esencial para que la web sea responsivo y se vea bien en celulares).
+Autor: <meta name="author" content="Nombre del autor">.
+Otros elementos de metadatos
+Además de la etiqueta <meta>, existen otros elementos que cumplen funciones de metadatos:
+<title>: El título que aparece en la pestaña del navegador.
+<link>: Se usa para enlazar el Favicon (el icono de la pestaña) o las hojas de estilo CSS.
+<style>: Para definir reglas CSS internas.
+Importancia según W3C y MDN
+Permiten que las máquinas interpreten el contexto del documento, mejorando la indexación (SEO) y la visualización en redes sociales mediante protocolos.
